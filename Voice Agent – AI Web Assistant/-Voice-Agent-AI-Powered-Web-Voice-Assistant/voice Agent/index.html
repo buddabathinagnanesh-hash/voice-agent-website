@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Voice Agent</title>
+    <meta name="description" content="A professional web-based voice agent.">
+    <!-- Google Fonts: Inter for a clean, modern look -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="app-container">
+        <header>
+            <h1>Voice Agent</h1>
+            <p class="subtitle">Hold <span class="key">Space</span> to speak</p>
+        </header>
+
+        <main>
+            <!-- STATUS -->
+            <div id="status">IDLE</div>
+
+            <div class="transcript-container">
+                <label for="speechText" class="input-label">Your Speech</label>
+                <!-- YOUR SPEECH -->
+                <textarea id="speechText" placeholder="Transcription will appear here..." readonly></textarea>
+
+                <label for="agentResponse" class="input-label">Agent Reply</label>
+                <!-- AGENT REPLY -->
+                <textarea id="agentResponse" placeholder="Agent response will appear here..." readonly></textarea>
+            </div>
+        </main>
+
+        <footer>
+            <div id="connection-status">Ready</div>
+        </footer>
+    </div>
+
+    <script src="script.js?v=2"></script>
+</body>
+
+</html>
